@@ -16,6 +16,10 @@ I build modern, responsive and user-friendly web applications using the MERN sta
 
 ## 🛠️ Technical Skills
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,postgres,git,github,vscode&perline=6" />
+</p>
+
 **Frontend**
 - HTML5
 - CSS3
