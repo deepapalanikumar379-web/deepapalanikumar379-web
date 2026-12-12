@@ -41,9 +41,17 @@ I build modern, responsive and user-friendly web applications using the MERN sta
 
 ## 🚀 Featured Projects
 
-### 1. CareerForge Pro
-AI-powered Resume Builder.
+### 🚀 CareerForge Pro – AI Resume Builder
 
+An AI-powered career platform designed to simplify resume creation and career preparation.
+
+**My Contribution:** Frontend Design & UI Development
+
+**Team Project:** Developed collaboratively with Sameera, Harika and Vimal.
+
+**Tech Stack:** React.js, JavaScript and MERN technologies.
+
+🔗 [View Project on GitHub](https://github.com/vimalrajput05/CareerForge-Pro)
 ### 2. BlueBiz
 Full-stack communication platform.
 
