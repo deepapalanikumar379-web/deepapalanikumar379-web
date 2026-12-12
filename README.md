@@ -1,16 +1,66 @@
-## Hi there 👋
+# 👋 Hi, I'm Deepa P.
 
-<!--
-**deepapalanikumar379-web/deepapalanikumar379-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Full Stack MERN Developer
 
-Here are some ideas to get you started:
+I build modern, responsive and user-friendly web applications using the MERN stack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Science Student at KCG College of Technology
+- 💻 Full Stack MERN Developer
+- 🌱 Passionate about web development and problem-solving
+- 🚀 Building real-world web applications
+- 🎯 Always learning and improving my development skills
+
+## 🛠️ Technical Skills
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MongoDB
+- PostgreSQL
+
+**Tools**
+- Git & GitHub
+- VS Code
+- REST APIs
+
+## 🚀 Featured Projects
+
+### 1. CareerForge Pro
+AI-powered Resume Builder.
+
+### 2. BlueBiz
+Full-stack communication platform.
+
+### 3. Extension.ai
+AI-powered Chrome Extension Generator.
+
+### 4. Online Medical Consultation System
+Web-based medical consultation platform.
+
+## 📜 Certifications
+
+- NPTEL – Cloud Computing
+- Infosys Springboard – Introduction to NLP
+
+## 🤝 Connect With Me
+
+- GitHub: [@deepapalanikumar379-web](https://github.com/deepapalanikumar379-web)
+
+---
+
+### ✨ Developer Mindset
+
+*Turning ideas into functional and meaningful digital experiences.*
+
