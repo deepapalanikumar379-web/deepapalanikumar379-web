@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Deepa P.
+# 👋 Hi, I'm Deepa
 
 ### 💻 Full Stack MERN Developer
 
